@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="454" viewBox="0 0 1040 454" role="img" aria-labelledby="title description">
+  <title id="title">Four wrong counts and four correct totals</title>
+  <desc id="description">After a mistaken swap the north store sees 18 sage and 10 coral notebooks, the south 8 sage and 15 coral. The rows still total 26 and 25. The columns still total 28 and 23.</desc>
+  <rect x="1" y="1" width="1038" height="452" rx="18" fill="#f8f8f2" stroke="#d6d9cd"/>
+  <g font-family="Arial, sans-serif" fill="#192f34">
+    <text x="34" y="45" font-size="16" letter-spacing="2" font-weight="bold" fill="#075e56">FOLIO   /   TWO COLOURS, TWO DEPOTS</text>
+    <text x="34" y="100" font-size="36" font-weight="bold">Four counts are wrong. Every margin adds up.</text>
+    <g font-size="18" font-weight="bold" text-anchor="middle" fill="#536866">
+      <text x="328" y="158">NORTH</text><text x="561" y="158">SOUTH</text><text x="850" y="158">BOTH DEPOTS</text>
+    </g>
+    <path d="M34 175 H1006 M34 342 H1006 M704 133 V404" fill="none" stroke="#bdcac4" stroke-width="1.5"/>
+    <rect x="35" y="208" width="26" height="26" rx="5" fill="#91ab9a"/>
+    <rect x="35" y="286" width="26" height="26" rx="5" fill="#ef8a71"/>
+    <g font-size="24" font-weight="bold">
+      <text x="79" y="229">Sage</text><text x="79" y="307">Coral</text><text x="35" y="388">Both colours</text>
+    </g>
+    <g fill="#fae3d5">
+      <rect x="225" y="191" width="206" height="59" rx="11"/><rect x="458" y="191" width="206" height="59" rx="11"/>
+      <rect x="225" y="269" width="206" height="59" rx="11"/><rect x="458" y="269" width="206" height="59" rx="11"/>
+    </g>
+    <g font-size="25" text-anchor="middle" fill="#8f3319">
+      <text x="328" y="229">19 → 18</text><text x="561" y="229">7 → 8</text>
+      <text x="328" y="307">9 → 10</text><text x="561" y="307">16 → 15</text>
+    </g>
+    <g font-size="25" text-anchor="middle" fill="#075e56" font-weight="bold">
+      <text x="850" y="229">26 → 26</text><text x="850" y="307">25 → 25</text>
+      <text x="328" y="388">28 → 28</text><text x="561" y="388">23 → 23</text>
+      <text x="850" y="388">51 → 51</text>
+    </g>
+    <text x="35" y="431" font-size="17" fill="#536866">Expected → imported units. This view shows the two notebook colours in a five-product test shop.</text>
+  </g>
+</svg>

@@ -6,6 +6,10 @@ Six sage notebooks have landed on the coral variant. Both colours cost £18, so 
 
 ![North depot. Sage is short by six units and coral is over by six. Both totals are 28.](docs/trial.svg)
 
+### What can the totals miss?
+
+[Every total agrees. Can I pick up ten notebooks?](docs/ten-notebooks.md) A check catches all 90 single moves, then misses every one of 20 paired swaps. Read the experiment or [inspect the full CSV](examples/blind-spots.csv).
+
 ### Try it in a minute
 
 [Download the ZIP](https://github.com/VTurchynovych/cutover-audit/archive/refs/heads/main.zip), extract it and open [demo/index.html](demo/index.html) in a browser. Switch between **EN** and **PL**. Try the repeated key, then the corrected trial. The viewer runs offline using the same comparison function as the CLI.
@@ -24,7 +28,7 @@ Six sage notebooks have landed on the coral variant. Both colours cost £18, so 
 Node.js 24. No package installation, database server or account required.
 
 ```sh
-node --test test/audit.test.cjs
+node --test test/audit.test.cjs test/totals.test.cjs
 node check.cjs cases/fixed.json
 node check.cjs cases/swap.json
 ```
