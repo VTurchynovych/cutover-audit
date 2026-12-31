@@ -1,0 +1,207 @@
+{
+  "version": 1,
+  "map": {
+    "variants": [
+      {
+        "source": "F-31",
+        "target": "V-031"
+      },
+      {
+        "source": "F-32",
+        "target": "V-032"
+      },
+      {
+        "source": "F-40",
+        "target": "V-040"
+      },
+      {
+        "source": "F-55",
+        "target": "V-055"
+      },
+      {
+        "source": "F-64",
+        "target": "V-064"
+      }
+    ],
+    "locations": [
+      {
+        "source": "DEP-N",
+        "target": "NORTH"
+      },
+      {
+        "source": "DEP-S",
+        "target": "SOUTH"
+      }
+    ]
+  },
+  "source": {
+    "cutoff": "2026-04-15T17:00:00Z",
+    "rows": [
+      {
+        "id": "F-31",
+        "location": "DEP-N",
+        "sku": "A5-SAGE",
+        "units": 19,
+        "minor": 1800,
+        "currency": "GBP"
+      },
+      {
+        "id": "F-31",
+        "location": "DEP-S",
+        "sku": "A5-SAGE",
+        "units": 7,
+        "minor": 1800,
+        "currency": "GBP"
+      },
+      {
+        "id": "F-32",
+        "location": "DEP-N",
+        "sku": "A5-CORAL",
+        "units": 9,
+        "minor": 1800,
+        "currency": "GBP"
+      },
+      {
+        "id": "F-32",
+        "location": "DEP-S",
+        "sku": "A5-CORAL",
+        "units": 16,
+        "minor": 1800,
+        "currency": "GBP"
+      },
+      {
+        "id": "F-40",
+        "location": "DEP-N",
+        "sku": "CLIP-BRASS",
+        "units": 5,
+        "minor": 1250,
+        "currency": "GBP"
+      },
+      {
+        "id": "F-40",
+        "location": "DEP-S",
+        "sku": "CLIP-BRASS",
+        "units": 13,
+        "minor": 1250,
+        "currency": "GBP"
+      },
+      {
+        "id": "F-55",
+        "location": "DEP-N",
+        "sku": "WRAP-SKY",
+        "units": 14,
+        "minor": 650,
+        "currency": "GBP"
+      },
+      {
+        "id": "F-55",
+        "location": "DEP-S",
+        "sku": "WRAP-SKY",
+        "units": 6,
+        "minor": 650,
+        "currency": "GBP"
+      },
+      {
+        "id": "F-64",
+        "location": "DEP-N",
+        "sku": "PEN-INK",
+        "units": 11,
+        "minor": 900,
+        "currency": "GBP"
+      },
+      {
+        "id": "F-64",
+        "location": "DEP-S",
+        "sku": "PEN-INK",
+        "units": 20,
+        "minor": 900,
+        "currency": "GBP"
+      }
+    ]
+  },
+  "target": {
+    "cutoff": "2026-04-15T17:00:00Z",
+    "rows": [
+      {
+        "id": "V-031",
+        "location": "NORTH",
+        "sku": "A5-SAGE",
+        "units": 14,
+        "minor": 1800,
+        "currency": "GBP"
+      },
+      {
+        "id": "V-031",
+        "location": "SOUTH",
+        "sku": "A5-SAGE",
+        "units": 7,
+        "minor": 1800,
+        "currency": "GBP"
+      },
+      {
+        "id": "V-031",
+        "location": "NORTH",
+        "sku": "A5-SAGE",
+        "units": 14,
+        "minor": 1800,
+        "currency": "GBP"
+      },
+      {
+        "id": "V-032",
+        "location": "SOUTH",
+        "sku": "A5-CORAL",
+        "units": 16,
+        "minor": 1800,
+        "currency": "GBP"
+      },
+      {
+        "id": "V-040",
+        "location": "NORTH",
+        "sku": "CLIP-BRASS",
+        "units": 5,
+        "minor": 1250,
+        "currency": "GBP"
+      },
+      {
+        "id": "V-040",
+        "location": "SOUTH",
+        "sku": "CLIP-BRASS",
+        "units": 13,
+        "minor": 1250,
+        "currency": "GBP"
+      },
+      {
+        "id": "V-055",
+        "location": "NORTH",
+        "sku": "WRAP-SKY",
+        "units": 14,
+        "minor": 650,
+        "currency": "GBP"
+      },
+      {
+        "id": "V-055",
+        "location": "SOUTH",
+        "sku": "WRAP-SKY",
+        "units": 6,
+        "minor": 650,
+        "currency": "GBP"
+      },
+      {
+        "id": "V-064",
+        "location": "NORTH",
+        "sku": "PEN-INK",
+        "units": 11,
+        "minor": 900,
+        "currency": "GBP"
+      },
+      {
+        "id": "V-064",
+        "location": "SOUTH",
+        "sku": "PEN-INK",
+        "units": 20,
+        "minor": 900,
+        "currency": "GBP"
+      }
+    ]
+  }
+}

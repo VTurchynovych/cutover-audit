@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="302" viewBox="0 0 1000 302" role="img" aria-labelledby="title description">
+  <title id="title">The trial balances but two variants disagree</title>
+  <desc id="description">At North the ERP has 19 sage and 9 coral notebooks. The store shows 13 sage and 15 coral. The sum is 28 either way.</desc>
+  <rect x="1" y="1" width="998" height="300" rx="18" fill="#f8f8f2" stroke="#d6d9cd"/>
+  <g font-family="Segoe UI, Arial, sans-serif" fill="#192f34">
+    <g font-size="16" letter-spacing="2" font-weight="700" fill="#075e56">
+      <text x="34" y="44">FOLIO   /   NORTH DEPOT</text>
+      <rect x="819" y="18" width="147" height="40" rx="20" fill="#ffe2cf"/>
+      <text x="892" y="44" text-anchor="middle" fill="#913712">HOLD</text>
+    </g>
+    <g font-size="16" font-weight="600" fill="#536866">
+      <text x="34" y="96">VARIANT</text>
+      <rect x="266" y="83" width="14" height="14" rx="3" fill="#066b66"/><text x="292" y="96">ERP</text>
+      <rect x="373" y="83" width="14" height="14" rx="3" fill="#db643a"/><text x="399" y="96">STORE</text>
+      <text x="904" y="96" text-anchor="middle">CHANGE</text>
+    </g>
+    <path d="M34 110H966M34 190H966" stroke="#d9dfd6"/>
+    <g font-size="23" font-weight="600">
+      <text x="35" y="158">A5-SAGE</text>
+      <text x="35" y="238">A5-CORAL</text>
+    </g>
+    <g fill="#066b66">
+      <rect x="266" y="127" width="475" height="17" rx="5"/>
+      <rect x="266" y="207" width="225" height="17" rx="5"/>
+    </g>
+    <g fill="#db643a">
+      <rect x="266" y="154" width="325" height="17" rx="5"/>
+      <rect x="266" y="234" width="375" height="17" rx="5"/>
+    </g>
+    <g font-size="20" font-weight="600">
+      <text x="754" y="143">19</text><text x="604" y="170">13</text>
+      <text x="504" y="223">9</text><text x="654" y="250">15</text>
+    </g>
+    <g font-size="27" text-anchor="middle" font-weight="700" fill="#963814">
+      <text x="904" y="158">−6</text><text x="904" y="238">+6</text>
+    </g>
+    <text x="34" y="282" font-size="16" fill="#536866">28 notebooks in each export. Both colours cost £18 per unit.</text>
+  </g>
+</svg>

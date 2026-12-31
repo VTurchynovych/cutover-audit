@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Folio • Trial balance</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="../src/trials.js"></script>
+  <script defer src="../src/audit.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header>
+    <div class="brand"><svg viewBox="0 0 42 38" aria-hidden="true"><path d="M4 10 23 3l15 5-18 7Z" fill="#066b66"/><path d="m4 15 16 5 18-7v6l-18 7-16-5Z" fill="#519889"/><path d="m4 26 16 5 18-7v5l-18 7-16-5Z" fill="#f06439"/></svg><strong>Folio</strong><span data-copy="type"></span></div>
+    <div class="langs"><button id="en" lang="en" aria-label="English">EN</button><button id="pl" lang="pl" aria-label="Polski">PL</button></div>
+  </header>
+  <main>
+    <noscript>Enable JavaScript to run this local comparison.</noscript>
+    <div class="intro">
+      <div>
+        <div class="kicker" data-copy="trial"></div>
+        <h1 data-copy="headline"></h1>
+        <p data-copy="intro"></p>
+      </div>
+      <dl class="totals">
+        <div><dt data-copy="items"></dt><dd id="totalUnits"></dd></div>
+        <div><dt data-copy="amount"></dt><dd id="totalMoney"></dd></div>
+      </dl>
+    </div>
+    <nav aria-label="Trials" id="trials"></nav>
+    <section class="pane" aria-live="polite">
+      <article id="evidence">
+        <div class="bar"><span id="flag"></span><span id="count"></span></div>
+        <h2 id="story"></h2>
+        <div id="drawing"></div>
+        <div class="legend" id="legend"></div>
+        <div class="action"><div data-copy="action" class="kicker"></div><p id="recovery"></p></div>
+      </article>
+      <article class="ledger">
+        <div class="bar"><h3 data-copy="ledger"></h3><span id="stamp"></span></div>
+        <table>
+          <thead><tr><th data-copy="sku"></th><th data-copy="a"></th><th data-copy="b"></th><th data-copy="check"></th></tr></thead>
+          <tbody id="lines"></tbody>
+        </table>
+        <p id="footnote"></p>
+      </article>
+    </section>
+  </main>
+  <footer><span data-copy="data"></span><span>Vladyslav Turchynovych</span></footer>
+</body>
+</html>

@@ -1,0 +1,5 @@
+trial,rows,units,GBP_minor,totals_equal,same_cutoff,blocked,decision
+swap,10,120,155200,true,true,2,HOLD
+duplicate,10,120,155200,true,true,2,HOLD
+stale,10,120,155200,true,false,10,HOLD
+fixed,10,120,155200,true,true,0,PASS
